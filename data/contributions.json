@@ -1,31 +1,31 @@
 {
   "username": "samurai124",
-  "generated_at": "2026-11-28T15:30:44Z",
+  "generated_at": "2026-11-29T15:33:15Z",
   "range": {
-    "start": "2025-11-23",
+    "start": "2025-11-30",
+    "end": "2026-11-29"
+  },
+  "total_contributions": 553,
+  "active_days": 162,
+  "avg_per_active_day": 3.4,
+  "current_streak": {
+    "length": 54,
+    "start": "2026-10-06",
     "end": "2026-11-28"
   },
-  "total_contributions": 523,
-  "active_days": 165,
-  "avg_per_active_day": 3.2,
-  "current_streak": {
-    "length": 53,
-    "start": "2026-10-06",
-    "end": "2026-11-27"
-  },
   "longest_streak": {
-    "length": 53,
+    "length": 54,
     "start": "2026-10-06",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
-    "date": "2026-02-18",
-    "count": 25
+    "date": "2026-11-25",
+    "count": 36
   },
   "monthly": [
     {
       "month": "2025-11",
-      "total": 25
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 84
+      "total": 139
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 3
-    },
-    {
-      "date": "2025-11-25",
-      "count": 2
-    },
-    {
-      "date": "2025-11-26",
-      "count": 17
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 3
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1543,11 +1515,11 @@
     },
     {
       "date": "2026-11-24",
-      "count": 5
+      "count": 19
     },
     {
       "date": "2026-11-25",
-      "count": 1
+      "count": 36
     },
     {
       "date": "2026-11-26",
@@ -1555,10 +1527,14 @@
     },
     {
       "date": "2026-11-27",
-      "count": 1
+      "count": 3
     },
     {
       "date": "2026-11-28",
+      "count": 4
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
